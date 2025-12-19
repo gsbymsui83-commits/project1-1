@@ -1,5 +1,20 @@
+:root {
+    --main-color: #5B2386;
+    --sub-color: #FCEE21;
+    --white: #FFFFFF;
+
+    --text-yellow: #F5DF4D;
+    --icon-purple: #8443B6;
+
+    --font-main: 'GmarketSansMedium', sans-serif;
+    --font-sub: 'GmarketSansBold', sans-serif;
+    --footer: 'Noto Sans KR', sans-serif;
+    --font-tvn: 'tvN Bold', sans-serif;
+    
+}
+
 body {
-      background-color: #662d91;
+      background-color: var(--main-color);
       display: flex;
       justify-content: center;
 }
@@ -15,16 +30,16 @@ body {
         }
 
     header {
-    border: 1px solid red;
     width: 297px;
     height: 186px;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
+    gap: 
 
 }
-header .title-img {
-    border: 1px solid green;
+  header .title-img {
     width: 278px;
     height: 130px;
     background-image: url("../images/title.png");
@@ -35,28 +50,30 @@ header .title-img {
 }
 
 header p {
-    border: 1px solid orange;
     width: 297px;
     height: 24px;
     margin-top: 10px;
     font-size: 22px;
     text-align: center;
     line-height: 24px;
+    font-family: var(--font-tvn);
+    color: var(--text-yellow)
 }
 
 section {
-    border: 1px solid red;
-    color:#ffffff; 
+    color: var(--white); 
     width: 330px;
     height: 584px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 60px
+    gap: 60px;
+    font-size: 14px;
+    text-align: center;
+    font-family: var(--font-main);
 }
 
 .section-1 {
-    border: 1px solid green;
     height: 68px;
     display: flex;
     flex-direction: row;
@@ -64,7 +81,7 @@ section {
     justify-content: center;
 }
 
-.section-1 p {
+.section-1 .text {
     width: 290px;;
     font-size: 14px;
 }
@@ -88,35 +105,86 @@ section {
 }
 
 .section-2 {
-    border: 1px solid green;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     width: 319px;
     height: 350px;
+    text-align: center;
     
 }
 
 .section-2 .text-1{
-    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
     width: 319px;
     height: 114px;
-   
 }
+.section-2 .line-1 {
+    line-height: 38px;
+}
+
+.box {
+    display: inline-block;
+    vertical-align: middle;
+
+}
+.box-1 {
+    /* margin: 0px 8px; */
+    width: 156px;
+    height: 38px;
+    border-radius: 8px;
+    background-color: var(--white);
+    color:#BABCBE;
+}
+
 .section-2 .button {
    margin: 50px 39.5px ;
    width: 240px;
    height: 72px;
    border-radius: 10px;
-    background-color: #FCEE21;
+   background-color: var(--sub-color);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 24px;
     
 }
 
-.section-2 .text-2 {
+.section-2 .text-2{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
     width: 286px;
     height: 64px;
-
+    font-size: 12px;
+}
+.section-2 .line-2 {
+    line-height: 24px;
 }
 
+.box-2 {
+    margin: 0px 8px; 
+    width: 116px;
+    height: 24px;
+    vertical-align: middle;
+    font-size: 24px;
+    font-family: var(--font-sub);
+  
+}
+
+.box-3 {
+    margin: 0px 8px; 
+    width: 56px;
+    height: 24px;
+    vertical-align: middle;
+    font-size: 24px;
+    font-family: var(--font-sub);
+}
+
+
 .section-3 {
-    border: 1px solid green;
     width: 313px;
     height: 46px;
     display: flex;
@@ -124,41 +192,40 @@ section {
     justify-content: center;
     align-items: center;
     gap: 8px;
+    color: var(--main-color);
     
 }
 
 .section-3 .btn-1 {
     width: 203px;
     height: 46px;
-    background-color: #FCEE21;
-    border-radius: 12px;
-
+    background-color: var(--sub-color);
 }
 
 .section-3 .btn-2 {
     width: 102px;
     height: 46px;
-    background-color: #Ffffff;
-    border-radius: 12px;
-    color: #5B2386
-
+    background-color: var(--white);
 }
 
 .btn-1, .btn-2 {
    display: flex;
    justify-content: center;
    align-items: center;
+   border-radius: 12px;
+   font-family: var(--font-sub);
 
 }
 
 footer {
-    border: 1px solid red;
     width: 261px;
     height: 64px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 12px;
+    
    
 
 }
@@ -177,5 +244,7 @@ footer .text {
     width: 261px;
     height: 24px;
     font-size: 9px;
+    font-family: var(--footer);
+    color: var(--white);
 
 }
